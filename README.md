@@ -15,4 +15,4 @@ This prevents losing work if the session resets and ensures you can edit freely.
 
 ## Slides
 
-- PDF: [`slides/270108_dna_seq_alignments.pdf`](slides/2670108_dna_seq_alignments.pdf)
+- PDF: [`slides/270108_dna_seq_alignments.pdf`](slides/270108_dna_seq_alignments.pdf)
