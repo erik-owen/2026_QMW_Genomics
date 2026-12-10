@@ -15,9 +15,11 @@ Install a pinned Trim Galore release
 TG_VERSION=“0.6.10”
 TG_DIR=“/opt/trim_galore”
 TG_ARCHIVE=“/tmp/trim_galore.tar.gz”
-curl -fL --retry 3
--o “$TG_ARCHIVE”
-“https://github.com/FelixKrueger/TrimGalore/archive/refs/tags/${TG_VERSION}.tar.gz”
+
+curl -fL --retry 3 \
+  -o “$TG_ARCHIVE” \
+  “https://github.com/FelixKrueger/TrimGalore/archive/refs/tags/${TG_VERSION}.tar.gz”
+  
 rm -rf “$TG_DIR”
 mkdir -p “$TG_DIR”
 tar -xzf “$TG_ARCHIVE” -C “$TG_DIR” --strip-components=1
