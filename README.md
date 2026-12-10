@@ -1,6 +1,6 @@
-# 2026_QMW_Genomics
+# 2027_QMW_Genomics
 
-Repo for the Genomics Module of the 2026 MIT Quantitative Methods Workshop.
+Repo for the Genomics Module of the 2027 MIT Quantitative Methods Workshop.
 
 ## Run in Colab
 
@@ -15,4 +15,4 @@ This prevents losing work if the session resets and ensures you can edit freely.
 
 ## Slides
 
-- PDF: [`slides/260105_dna_seq_alignments.pdf`](slides/260105_dna_seq_alignments.pdf)
+- PDF: [`slides/270108_dna_seq_alignments.pdf`](slides/2670108_dna_seq_alignments.pdf)
