@@ -11,7 +11,7 @@ sudo DEBIAN_FRONTEND=noninteractive apt-get -qq install -y \
 python3 -m pip -q install --upgrade pip
 python3 -m pip -q install cutadapt
 
-Install a pinned Trim Galore release
+# Install a pinned Trim Galore release
 TG_VERSION=“0.6.10”
 TG_DIR=“/opt/trim_galore”
 TG_ARCHIVE=“/tmp/trim_galore.tar.gz”
