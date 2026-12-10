@@ -11,19 +11,12 @@ sudo DEBIAN_FRONTEND=noninteractive apt-get -qq install -y \
 python3 -m pip -q install --upgrade pip
 python3 -m pip -q install cutadapt
 
-## Download TrimGalore from GitHub
-# Install a pinned Trim Galore release
-TG_VERSION="0.6.10"
+# Download TrimGalore from GitHub
 TG_DIR="/opt/trim_galore"
-TG_ARCHIVE="/tmp/trim_galore.tar.gz"
-
-curl -fL --retry 3 \
-  -o "$TG_ARCHIVE" \
-  "https://github.com/FelixKrueger/TrimGalore/archive/refs/tags/${TG_VERSION}.tar.gz"
-
-rm -rf "$TG_DIR"
-mkdir -p "$TG_DIR"
-tar -xzf "$TG_ARCHIVE" -C "$TG_DIR" --strip-components=1
+mkdir -p "${TG_DIR}"
+curl -L -o /tmp/trim_galore.tar.gz \
+  https://github.com/FelixKrueger/TrimGalore/archive/refs/heads/master.tar.gz
+tar -xzf /tmp/trim_galore.tar.gz -C "${TG_DIR}" --strip-components 1
 
 chmod +x "${TG_DIR}/trim_galore"
 ln -sf "${TG_DIR}/trim_galore" /usr/local/bin/trim_galore
